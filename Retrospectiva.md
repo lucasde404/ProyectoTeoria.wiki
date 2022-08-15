@@ -3,4 +3,4 @@ Lo bueno es que el grupo se comunicó por WhatsApp y aunque tuvimos tiempos de t
 De esta manera, llegamos a coordinar un horario donde se reúne la mayoría del scrum team. 
 Como solución también se nos ocurrió organizarnos con la ayuda del google calendar para recibir las notificaciones de las clases y que asistan los integrantes que puedan, para luego comuniquen a los demás un resumen de lo dado o visto en las clases. 
 
-* Alejandra Colqui Sueldo, Paloma Montani, Vargas Verónica Cecilia, Christian José Murua Ayosa, Varela Matías Oscar, Edgardo Valle, Lorena Vanesa Delgado, Lucas de la Rosa
+Alejandra Colqui Sueldo, Paloma Montani, Vargas Verónica Cecilia, Christian José Murua Ayosa, Varela Matías Oscar, Edgardo Valle, Lorena Vanesa Delgado, Lucas de la Rosa
